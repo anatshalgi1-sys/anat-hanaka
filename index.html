@@ -8,7 +8,7 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap" rel="stylesheet">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -16,7 +16,8 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Heebo', 'sans-serif'],
+                        sans: ['Assistant', 'sans-serif'],
+                        serif: ['"Frank Ruhl Libre"', 'serif'],
                     },
                     colors: {
                         brand: {
@@ -43,7 +44,7 @@
     <!-- סרגל ניווט -->
     <header class="sticky top-0 z-40 bg-brand-bg/95 backdrop-blur-sm border-b border-brand-primary/15">
         <div class="max-w-4xl mx-auto px-5 h-16 flex items-center justify-between">
-            <a href="#" class="text-lg font-bold text-brand-text tracking-tight">
+            <a href="#" class="font-serif text-xl font-bold text-brand-text tracking-tight">
                 ענת שלגי | הדרכת הנקה
             </a>
             <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-brand-muted">
@@ -76,17 +77,17 @@
                 </svg>
             </div>
 
-            <p class="text-sm font-medium text-brand-primary mb-3">
+            <p class="text-sm font-semibold text-brand-primary mb-3">
                 ענת שלגי · מדריכת הנקה מוסמכת באזור השפלה
             </p>
-            <h1 class="text-3xl sm:text-5xl font-extrabold text-brand-text leading-tight mb-6">
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold text-brand-text leading-snug mb-6">
                 הגוף שלך יודע לייצר חלב, אבל להניק זו מיומנות שלומדים יחד. מותר לך לבקש עזרה בדרך.
             </h1>
-            <p class="text-lg text-brand-muted leading-relaxed mb-9">
+            <p class="text-lg sm:text-xl text-brand-muted leading-relaxed mb-9">
                 ייעוץ הנקה פרטי בבית שלך באזור השפלה או בבית חולים קפלן. עובדות ביחד על חיבור לשד, כאבים, פצעים, שאיבות וכל קושי שצץ אחרי הלידה, עד שאת מרגישה שהצלחת להניק או שעשית את המיטב.
             </p>
             <a href="#" onclick="window.open(WHATSAPP_URL, '_blank'); return false;" 
-               class="inline-flex items-center justify-center gap-3 bg-brand-primary hover:bg-brand-dark text-white font-bold text-lg px-8 py-4 rounded-full shadow-md transition">
+               class="inline-flex items-center justify-center gap-3 bg-brand-primary hover:bg-brand-dark text-white font-semibold text-lg px-8 py-4 rounded-full shadow-md transition">
                 <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/></svg>
                 <span>לתיאום ייעוץ בוואטסאפ</span>
             </a>
@@ -103,7 +104,7 @@
     <!-- שירותים ומחירים -->
     <section id="services" class="py-14 bg-[#fdfaf5] px-5">
         <div class="max-w-4xl mx-auto">
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-text text-center mb-10">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-text text-center mb-10">
                 איך הייעוץ מתבצע
             </h2>
 
@@ -121,17 +122,17 @@
                                         <path d="M9 21v-6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6" />
                                     </svg>
                                 </div>
-                                <h3 class="text-xl font-bold text-brand-text">ייעוץ פרטי בבית שלך</h3>
+                                <h3 class="font-serif text-2xl font-bold text-brand-text">ייעוץ פרטי בבית שלך</h3>
                             </div>
-                            <span class="text-2xl font-extrabold text-brand-primary shrink-0">550 ₪</span>
+                            <span class="font-serif text-2xl font-bold text-brand-primary shrink-0">550 ₪</span>
                         </div>
-                        <p class="text-sm font-medium text-brand-muted mb-4">אזור השפלה · כשעתיים וחצי</p>
-                        <p class="text-brand-text/90 leading-relaxed mb-6">
+                        <p class="text-sm font-semibold text-brand-muted mb-4">אזור השפלה · כשעתיים וחצי</p>
+                        <p class="text-brand-text/90 text-lg leading-relaxed mb-6">
                             אני מגיעה אלייך הביתה למפגש של כשעתיים וחצי. מסתכלות יחד על החיבור לשד, מטפלות בכאבים, פצעים או שאיבות, ובונות תוכנית שמתאימה ליומיום שלך. הייעוץ כולל ליווי בוואטסאפ במשך שבועיים לאחר המפגש.
                         </p>
                     </div>
                     <a href="#" onclick="window.open(WHATSAPP_URL, '_blank'); return false;" 
-                       class="block text-center bg-brand-primary hover:bg-brand-dark text-white font-medium py-3 rounded-full transition">
+                       class="block text-center bg-brand-primary hover:bg-brand-dark text-white font-semibold py-3 rounded-full transition">
                         לתיאום ייעוץ בבית
                     </a>
                 </div>
@@ -147,17 +148,17 @@
                                         <path d="M12 20.5s-7.5-4.6-9.5-9.1C1 7.9 3.2 4.5 6.8 4.5c2.1 0 3.7 1.1 5.2 2.8 1.5-1.7 3.1-2.8 5.2-2.8 3.6 0 5.8 3.4 4.3 6.9-2 4.5-9.5 9.1-9.5 9.1z" />
                                     </svg>
                                 </div>
-                                <h3 class="text-xl font-bold text-brand-text">ייעוץ בבית חולים קפלן</h3>
+                                <h3 class="font-serif text-2xl font-bold text-brand-text">ייעוץ בבית חולים קפלן</h3>
                             </div>
-                            <span class="text-2xl font-extrabold text-brand-primary shrink-0">250 ₪</span>
+                            <span class="font-serif text-2xl font-bold text-brand-primary shrink-0">250 ₪</span>
                         </div>
-                        <p class="text-sm font-medium text-brand-muted mb-4">מחלקת יולדות קפלן · כשעה</p>
-                        <p class="text-brand-text/90 leading-relaxed mb-6">
+                        <p class="text-sm font-semibold text-brand-muted mb-4">מחלקת יולדות קפלן · כשעה</p>
+                        <p class="text-brand-text/90 text-lg leading-relaxed mb-6">
                             מפגש של כשעה כבר בימים הראשונים אחרי הלידה, כדי לדייק את ההנקה מההתחלה ולענות על כל מה שעולה במחלקה. הייעוץ כולל ליווי בוואטסאפ במשך שבועיים לאחר המפגש.
                         </p>
                     </div>
                     <a href="#" onclick="window.open(WHATSAPP_URL, '_blank'); return false;" 
-                       class="block text-center border-2 border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white font-medium py-3 rounded-full transition">
+                       class="block text-center border-2 border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white font-semibold py-3 rounded-full transition">
                         לתיאום ייעוץ בקפלן
                     </a>
                 </div>
@@ -184,16 +185,16 @@
                 <span class="h-px w-8 bg-brand-primary/40"></span>
             </div>
 
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-text mb-6">נעים להכיר, אני ענת שלגי</h2>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-text mb-6">נעים להכיר, אני ענת שלגי</h2>
             
-            <div class="space-y-4 text-brand-text/90 leading-relaxed text-base sm:text-lg">
+            <div class="space-y-4 text-brand-text/90 leading-relaxed text-lg">
                 <p>
                     מדריכת הנקה מוסמכת במסלול ההסמכה ליועצת הנקה בינלאומית (IBCLC), עם ניסיון בליווי יולדות בבתי החולים ובקהילה. למדתי הדרכת הנקה אחרי שיועצת ההנקה שלי הצילה לי את ההנקה, והחלטתי להמשיך בדרך הבינלאומית והארוכה כדי להפוך ליועצת בעצמי. אני לא מפסיקה ללמוד ולהתמקצע.
                 </p>
                 <p>
                     בהכשרתי אני גם עורכת דין, והיום אני עובדת בעמותה שפועלת להכשרה, ליווי והנגשת ידע לאנשי צוות רפואי וטיפול לילדים בקהילה.
                 </p>
-                <p class="pt-4 border-t border-brand-primary/20 font-medium text-brand-text">
+                <p class="pt-4 border-t border-brand-primary/20 font-semibold text-brand-text">
                     אני מאמינה בליווי צמוד שלך, שתישארי בלי שאלות פתוחות, ושבעזרת הידע והתמיכה תוכלי להקשיב לעצמך ולבחור את הדרך הכי נכונה עבורך בהנקה ובהורות בכלל.
                 </p>
             </div>
@@ -210,35 +211,35 @@
     <!-- שאלות נפוצות -->
     <section id="faq" class="py-14 bg-[#fdfaf5] px-5">
         <div class="max-w-2xl mx-auto">
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-text text-center mb-10">שאלות נפוצות</h2>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-text text-center mb-10">שאלות נפוצות</h2>
             
             <div class="space-y-4">
                 <details class="group bg-brand-bg rounded-xl p-5 cursor-pointer border border-brand-primary/15" open>
-                    <summary class="font-bold text-brand-text flex justify-between items-center list-none">
+                    <summary class="font-semibold text-lg text-brand-text flex justify-between items-center list-none">
                         <span>איפה הליווי מתבצע?</span>
                         <span class="text-brand-primary text-sm transition group-open:rotate-180">▼</span>
                     </summary>
-                    <p class="text-brand-muted mt-3 leading-relaxed">
+                    <p class="text-brand-muted text-lg mt-3 leading-relaxed">
                         בבית שלך באזור השפלה או בבית חולים קפלן.
                     </p>
                 </details>
 
                 <details class="group bg-brand-bg rounded-xl p-5 cursor-pointer border border-brand-primary/15">
-                    <summary class="font-bold text-brand-text flex justify-between items-center list-none">
+                    <summary class="font-semibold text-lg text-brand-text flex justify-between items-center list-none">
                         <span>מה העלות?</span>
                         <span class="text-brand-primary text-sm transition group-open:rotate-180">▼</span>
                     </summary>
-                    <p class="text-brand-muted mt-3 leading-relaxed">
+                    <p class="text-brand-muted text-lg mt-3 leading-relaxed">
                         העלות משתנה לפי מיקום הייעוץ: ייעוץ בבית באזור השפלה (כשעתיים וחצי) עולה 550 ₪. ייעוץ בבית חולים קפלן (כשעה) עולה 250 ₪.
                     </p>
                 </details>
 
                 <details class="group bg-brand-bg rounded-xl p-5 cursor-pointer border border-brand-primary/15">
-                    <summary class="font-bold text-brand-text flex justify-between items-center list-none">
+                    <summary class="font-semibold text-lg text-brand-text flex justify-between items-center list-none">
                         <span>האם נוכל להיות בקשר לאחר הייעוץ?</span>
                         <span class="text-brand-primary text-sm transition group-open:rotate-180">▼</span>
                     </summary>
-                    <p class="text-brand-muted mt-3 leading-relaxed">
+                    <p class="text-brand-muted text-lg mt-3 leading-relaxed">
                         בהחלט. הייעוץ כולל ליווי בוואטסאפ במשך שבועיים. לאחר מכן ניתן לקבוע פגישת המשך במחיר מוזל.
                     </p>
                 </details>
@@ -249,12 +250,12 @@
     <!-- סיום והנעה לפעולה -->
     <footer class="bg-brand-primary text-white py-14 px-5 text-center">
         <div class="max-w-xl mx-auto">
-            <h2 class="text-2xl font-bold mb-3">רוצה לתאם ייעוץ או להתייעץ לפני?</h2>
-            <p class="text-white/90 mb-7">
+            <h2 class="font-serif text-3xl font-bold mb-3">רוצה לתאם ייעוץ או להתייעץ לפני?</h2>
+            <p class="text-white/90 text-lg mb-7">
                 שלחי לי הודעה בוואטסאפ ונראה מתי הכי נוח להיפגש.
             </p>
             <a href="#" onclick="window.open(WHATSAPP_URL, '_blank'); return false;" 
-               class="inline-flex items-center justify-center gap-3 bg-white text-brand-text hover:bg-brand-bg font-bold text-lg px-8 py-3.5 rounded-full shadow-md transition">
+               class="inline-flex items-center justify-center gap-3 bg-white text-brand-text hover:bg-brand-bg font-semibold text-lg px-8 py-3.5 rounded-full shadow-md transition">
                 <span>שליחת הודעה בוואטסאפ</span>
             </a>
             <div class="mt-10 pt-6 border-t border-white/20 text-xs text-white/80">
