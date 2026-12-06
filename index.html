@@ -32,7 +32,7 @@
         }
     </script>
 </head>
-<body class="bg-brand-bg text-brand-text font-sans antialiased selection:bg-brand-primary selection:text-white">
+<body class="bg-brand-bg text-brand-text font-sans antialiased selection:bg-brand-primary selection:text-white overflow-x-hidden">
 
     <script>
         const WHATSAPP_PHONE = "972544946381";
@@ -58,9 +58,24 @@
         </div>
     </header>
 
-    <!-- פתיחה -->
-    <section class="pt-14 pb-16 md:pt-20 md:pb-24 px-5">
-        <div class="max-w-2xl mx-auto text-center">
+    <!-- פתיחה עם כתמי צבע רכים ואיור בוטני -->
+    <section class="relative pt-14 pb-16 md:pt-20 md:pb-24 px-5 overflow-hidden">
+        <!-- כתמי צבע אורגניים עדינים ברקע -->
+        <div class="pointer-events-none absolute -top-20 -right-20 w-72 h-72 rounded-full bg-brand-primary/10 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-16 -left-16 w-80 h-80 rounded-full bg-brand-primary/10 blur-3xl"></div>
+
+        <div class="relative max-w-2xl mx-auto text-center">
+            <!-- איור קו עדין של עלים -->
+            <div class="flex justify-center mb-5 text-brand-primary/75" aria-hidden="true">
+                <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M32 54V16" />
+                    <path d="M32 16C32 16 20 12 18 24C26 26 32 22 32 16Z" />
+                    <path d="M32 26C32 26 44 20 46 32C38 34 32 30 32 26Z" />
+                    <path d="M32 36C32 36 18 32 16 44C24 46 32 42 32 36Z" />
+                    <path d="M32 44C32 44 42 40 44 50C37 51 32 48 32 44Z" />
+                </svg>
+            </div>
+
             <p class="text-sm font-medium text-brand-primary mb-3">
                 ענת שלגי · מדריכת הנקה מוסמכת באזור השפלה
             </p>
@@ -78,8 +93,15 @@
         </div>
     </section>
 
+    <!-- מעבר גלי רך לפתיחת אזור השירותים -->
+    <div class="w-full overflow-hidden leading-none" aria-hidden="true">
+        <svg class="relative block w-full h-8 sm:h-12 fill-[#fdfaf5]" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+
     <!-- שירותים ומחירים -->
-    <section id="services" class="py-16 bg-white/70 border-y border-brand-primary/15 px-5">
+    <section id="services" class="py-14 bg-[#fdfaf5] px-5">
         <div class="max-w-4xl mx-auto">
             <h2 class="text-2xl sm:text-3xl font-bold text-brand-text text-center mb-10">
                 איך הייעוץ מתבצע
@@ -87,10 +109,20 @@
 
             <div class="grid md:grid-cols-2 gap-6">
                 <!-- ייעוץ בבית -->
-                <div class="bg-brand-bg rounded-2xl p-7 border border-brand-primary/20 flex flex-col justify-between">
+                <div class="bg-brand-bg rounded-2xl p-7 border border-brand-primary/20 shadow-sm flex flex-col justify-between">
                     <div>
-                        <div class="flex items-baseline justify-between gap-4 mb-4">
-                            <h3 class="text-xl font-bold text-brand-text">ייעוץ פרטי בבית שלך</h3>
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-brand-primary/15 text-brand-primary flex items-center justify-center shrink-0" aria-hidden="true">
+                                    <!-- אייקון בית דק -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 10.5L12 3l9 7.5" />
+                                        <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+                                        <path d="M9 21v-6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v6" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-text">ייעוץ פרטי בבית שלך</h3>
+                            </div>
                             <span class="text-2xl font-extrabold text-brand-primary shrink-0">550 ₪</span>
                         </div>
                         <p class="text-sm font-medium text-brand-muted mb-4">אזור השפלה · כשעתיים וחצי</p>
@@ -105,10 +137,18 @@
                 </div>
 
                 <!-- ייעוץ בקפלן -->
-                <div class="bg-brand-bg rounded-2xl p-7 border border-brand-primary/20 flex flex-col justify-between">
+                <div class="bg-brand-bg rounded-2xl p-7 border border-brand-primary/20 shadow-sm flex flex-col justify-between">
                     <div>
-                        <div class="flex items-baseline justify-between gap-4 mb-4">
-                            <h3 class="text-xl font-bold text-brand-text">ייעוץ בבית חולים קפלן</h3>
+                        <div class="flex items-start justify-between gap-4 mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-brand-primary/15 text-brand-primary flex items-center justify-center shrink-0" aria-hidden="true">
+                                    <!-- אייקון לב דק -->
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 20.5s-7.5-4.6-9.5-9.1C1 7.9 3.2 4.5 6.8 4.5c2.1 0 3.7 1.1 5.2 2.8 1.5-1.7 3.1-2.8 5.2-2.8 3.6 0 5.8 3.4 4.3 6.9-2 4.5-9.5 9.1-9.5 9.1z" />
+                                    </svg>
+                                </div>
+                                <h3 class="text-xl font-bold text-brand-text">ייעוץ בבית חולים קפלן</h3>
+                            </div>
                             <span class="text-2xl font-extrabold text-brand-primary shrink-0">250 ₪</span>
                         </div>
                         <p class="text-sm font-medium text-brand-muted mb-4">מחלקת יולדות קפלן · כשעה</p>
@@ -125,9 +165,25 @@
         </div>
     </section>
 
+    <!-- מעבר גלי רך לסיום אזור השירותים -->
+    <div class="w-full overflow-hidden leading-none rotate-180" aria-hidden="true">
+        <svg class="relative block w-full h-8 sm:h-12 fill-[#fdfaf5]" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+
     <!-- עליי -->
     <section id="about" class="py-16 px-5">
         <div class="max-w-2xl mx-auto">
+            <!-- עיטור מפריד עדין -->
+            <div class="flex items-center gap-3 mb-4 text-brand-primary/60" aria-hidden="true">
+                <span class="h-px w-8 bg-brand-primary/40"></span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3c-4 4-6 8-6 11a6 6 0 0 0 12 0c0-3-2-7-6-11z" />
+                </svg>
+                <span class="h-px w-8 bg-brand-primary/40"></span>
+            </div>
+
             <h2 class="text-2xl sm:text-3xl font-bold text-brand-text mb-6">נעים להכיר, אני ענת שלגי</h2>
             
             <div class="space-y-4 text-brand-text/90 leading-relaxed text-base sm:text-lg">
@@ -137,15 +193,22 @@
                 <p>
                     בהכשרתי אני גם עורכת דין, והיום אני עובדת בעמותה שפועלת להכשרה, ליווי והנגשת ידע לאנשי צוות רפואי וטיפול לילדים בקהילה.
                 </p>
-                <p class="pt-2 border-t border-brand-primary/20 font-medium text-brand-text">
+                <p class="pt-4 border-t border-brand-primary/20 font-medium text-brand-text">
                     אני מאמינה בליווי צמוד שלך, שתישארי בלי שאלות פתוחות, ושבעזרת הידע והתמיכה תוכלי להקשיב לעצמך ולבחור את הדרך הכי נכונה עבורך בהנקה ובהורות בכלל.
                 </p>
             </div>
         </div>
     </section>
 
+    <!-- מעבר גלי רך לשאלות נפוצות -->
+    <div class="w-full overflow-hidden leading-none" aria-hidden="true">
+        <svg class="relative block w-full h-8 sm:h-12 fill-[#fdfaf5]" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z"></path>
+        </svg>
+    </div>
+
     <!-- שאלות נפוצות -->
-    <section id="faq" class="py-16 bg-white/70 border-t border-brand-primary/15 px-5">
+    <section id="faq" class="py-14 bg-[#fdfaf5] px-5">
         <div class="max-w-2xl mx-auto">
             <h2 class="text-2xl sm:text-3xl font-bold text-brand-text text-center mb-10">שאלות נפוצות</h2>
             
