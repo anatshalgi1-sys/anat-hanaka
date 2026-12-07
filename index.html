@@ -54,8 +54,8 @@
                 ענת שלגי | הדרכת הנקה
             </a>
             <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-brand-muted">
-                <a href="#services" class="hover:text-brand-primary transition">הייעוצים והמחירים</a>
                 <a href="#about" class="hover:text-brand-primary transition">עליי</a>
+                <a href="#services" class="hover:text-brand-primary transition">הייעוצים והמחירים</a>
                 <a href="#faq" class="hover:text-brand-primary transition">שאלות נפוצות</a>
             </nav>
             <div class="flex items-center gap-3">
@@ -110,15 +110,47 @@
         </div>
     </section>
 
-    <!-- מעבר גלי רך לפתיחת אזור השירותים -->
+    <!-- מעבר גלי רך לפתיחת אזור "עליי" -->
     <div class="w-full overflow-hidden leading-none" aria-hidden="true">
         <svg class="relative block w-full h-8 sm:h-12 fill-[#fdfaf5]" viewBox="0 0 1200 120" preserveAspectRatio="none">
             <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
         </svg>
     </div>
 
+    <!-- עליי -->
+    <section id="about" class="py-16 bg-[#fdfaf5] px-5">
+        <div class="max-w-2xl mx-auto">
+            <!-- עיטור מפריד עדין -->
+            <div class="flex items-center gap-3 mb-4 text-brand-primary/60" aria-hidden="true">
+                <span class="h-px w-8 bg-brand-primary/40"></span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3c-4 4-6 8-6 11a6 6 0 0 0 12 0c0-3-2-7-6-11z" />
+                </svg>
+                <span class="h-px w-8 bg-brand-primary/40"></span>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl font-bold text-brand-text mb-6">נעים להכיר, אני ענת שלגי</h2>
+            
+            <div class="space-y-4 text-brand-text/90 leading-relaxed text-base sm:text-lg">
+                <p>
+                    מדריכת הנקה מוסמכת במסלול ההסמכה ליועצת הנקה בינלאומית (IBCLC), עם ניסיון בליווי יולדות בבתי החולים ובקהילה. למדתי הדרכת הנקה אחרי שיועצת ההנקה שלי הצילה לי את ההנקה, והחלטתי להמשיך בדרך הבינלאומית והארוכה כדי להפוך ליועצת בעצמי. אני לא מפסיקה ללמוד ולהתמקצע.
+                </p>
+                <p class="pt-4 border-t border-brand-primary/20 font-medium text-brand-text">
+                    אני מאמינה בליווי צמוד שלך, שתישארי בלי שאלות פתוחות, ושבעזרת הידע והתמיכה תוכלי להקשיב לעצמך ולבחור את הדרך הכי נכונה עבורך בהנקה ובהורות בכלל.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- מעבר גלי רך לסיום אזור "עליי" -->
+    <div class="w-full overflow-hidden leading-none rotate-180" aria-hidden="true">
+        <svg class="relative block w-full h-8 sm:h-12 fill-[#fdfaf5]" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+
     <!-- שירותים ומחירים -->
-    <section id="services" class="py-14 bg-[#fdfaf5] px-5">
+    <section id="services" class="py-16 px-5">
         <div class="max-w-4xl mx-auto">
             <div class="flex items-center justify-center gap-2.5 mb-10">
                 <svg class="w-5 h-5 text-brand-primary shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -131,7 +163,7 @@
 
             <div class="grid md:grid-cols-2 gap-6">
                 <!-- ייעוץ בבית -->
-                <div class="bg-brand-bg rounded-2xl p-7 border border-brand-primary/20 shadow-sm flex flex-col justify-between">
+                <div class="bg-[#fdfaf5] rounded-2xl p-7 border border-brand-primary/20 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="flex items-start justify-between gap-4 mb-4">
                             <div class="flex items-center gap-3">
@@ -159,7 +191,7 @@
                 </div>
 
                 <!-- ייעוץ בבית חולים -->
-                <div class="bg-brand-bg rounded-2xl p-7 border border-brand-primary/20 shadow-sm flex flex-col justify-between">
+                <div class="bg-[#fdfaf5] rounded-2xl p-7 border border-brand-primary/20 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="flex items-start justify-between gap-4 mb-4">
                             <div class="flex items-center gap-3">
@@ -183,38 +215,6 @@
                         לתיאום ייעוץ בבית החולים
                     </a>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- מעבר גלי רך לסיום אזור השירותים -->
-    <div class="w-full overflow-hidden leading-none rotate-180" aria-hidden="true">
-        <svg class="relative block w-full h-8 sm:h-12 fill-[#fdfaf5]" viewBox="0 0 1200 120" preserveAspectRatio="none">
-            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
-        </svg>
-    </div>
-
-    <!-- עליי -->
-    <section id="about" class="py-16 px-5">
-        <div class="max-w-2xl mx-auto">
-            <!-- עיטור מפריד עדין -->
-            <div class="flex items-center gap-3 mb-4 text-brand-primary/60" aria-hidden="true">
-                <span class="h-px w-8 bg-brand-primary/40"></span>
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 3c-4 4-6 8-6 11a6 6 0 0 0 12 0c0-3-2-7-6-11z" />
-                </svg>
-                <span class="h-px w-8 bg-brand-primary/40"></span>
-            </div>
-
-            <h2 class="text-2xl sm:text-3xl font-bold text-brand-text mb-6">נעים להכיר, אני ענת שלגי</h2>
-            
-            <div class="space-y-4 text-brand-text/90 leading-relaxed text-base sm:text-lg">
-                <p>
-                    מדריכת הנקה מוסמכת במסלול ההסמכה ליועצת הנקה בינלאומית (IBCLC), עם ניסיון בליווי יולדות בבתי החולים ובקהילה. למדתי הדרכת הנקה אחרי שיועצת ההנקה שלי הצילה לי את ההנקה, והחלטתי להמשיך בדרך הבינלאומית והארוכה כדי להפוך ליועצת בעצמי. אני לא מפסיקה ללמוד ולהתמקצע.
-                </p>
-                <p class="pt-4 border-t border-brand-primary/20 font-medium text-brand-text">
-                    אני מאמינה בליווי צמוד שלך, שתישארי בלי שאלות פתוחות, ושבעזרת הידע והתמיכה תוכלי להקשיב לעצמך ולבחור את הדרך הכי נכונה עבורך בהנקה ובהורות בכלל.
-                </p>
             </div>
         </div>
     </section>
